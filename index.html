@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello Kitty UXplorer 🎀</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<!-- PARTICLES BACKGROUND -->
+<div class="particles" id="particles"></div>
+
+<!-- LANDING SLIDE -->
+<div id="landingPage" class="page active">
+    <div class="landing-container">
+        <div class="kitty-character">
+            <div class="kitty-glow"></div>
+            <div class="kitty-head">
+                <div class="kitty-ear left"><div class="ear-inner"></div></div>
+                <div class="kitty-ear right"><div class="ear-inner"></div></div>
+                <div class="kitty-face">
+                    <div class="eyes">
+                        <div class="eye left"><div class="pupil"></div><div class="shine"></div></div>
+                        <div class="eye right"><div class="pupil"></div><div class="shine"></div></div>
+                    </div>
+                    <div class="nose"></div>
+                    <div class="whiskers">
+                        <div class="whisker-group left">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="whisker-group right">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bow">
+                    <div class="bow-left"></div>
+                    <div class="bow-center"></div>
+                    <div class="bow-right"></div>
+                </div>
+            </div>
+            <div class="sparkles">
+                <span class="sp sp1">✨</span>
+                <span class="sp sp2">💕</span>
+                <span class="sp sp3">⭐</span>
+                <span class="sp sp4">🌸</span>
+                <span class="sp sp5">✨</span>
+            </div>
+        </div>
+
+        <div class="landing-content">
+            <div class="badge fade-in">🎀 Kelompok 5 Presents</div>
+            <h1 class="fade-in delay-1">Hello<br><span class="gradient-text">UI/UX</span><br>World!</h1>
+            <p class="fade-in delay-2">Belajar UI/UX Design jadi lebih <strong>menyenangkan</strong> dan <strong>menggemaskan</strong> bersama kami~ 💕</p>
+            <div class="landing-actions fade-in delay-3">
+                <button class="btn-start" onclick="startJourney()">
+                    <i class="fas fa-magic"></i> Start Journey ✨
+                </button>
+                <div class="hint-text">✦ Siap untuk petualangan? ✦</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- <div class="scroll-deco">
+        <div class="deco-pill">UI Design</div>
+        <div class="deco-pill">UX Research</div>
+        <div class="deco-pill">Prototyping</div>
+        <div class="deco-pill">Usability</div>
+        <div class="deco-pill">User Flow</div>
+        <div class="deco-pill">Wireframe</div>
+    </div> -->
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="page">
+    <div class="login-scene">
+        <div class="login-deco-left">
+            <div class="deco-kitty small">🐱</div>
+            <div class="floating-icon" style="--delay:0s">💖</div>
+            <div class="floating-icon" style="--delay:1s">⭐</div>
+            <div class="floating-icon" style="--delay:2s">🎀</div>
+        </div>
+
+        <div class="login-card">
+            <div class="login-header">
+                <div class="login-kitty-mini">
+                    <span>🐾</span>
+                </div>
+                <h2>Welcome Back!</h2>
+                <p>Masuk ke Kitty World~ 🎀</p>
+            </div>
+
+            <form id="loginForm" class="login-form">
+                <div class="field-label">Email kamu</div>
+                <div class="input-group">
+                    <i class="fas fa-envelope input-icon"></i>
+                    <input type="email" id="email" placeholder="contoh@email.com" required>
+                    <div class="input-glow"></div>
+                </div>
+
+                <div class="field-label">Password rahasia</div>
+                <div class="input-group">
+                    <i class="fas fa-lock input-icon"></i>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                    <button type="button" class="toggle-pw" onclick="togglePassword()"><i class="fas fa-eye" id="eyeIcon"></i></button>
+                    <div class="input-glow"></div>
+                </div>
+
+                <div class="demo-hint">
+                    <span>💡 Demo:</span> kitty@email.com / kitty123
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    <span class="btn-text"><i class="fas fa-door-open"></i> Masuk ke Kitty World 🎀</span>
+                    <span class="btn-loader hidden"><i class="fas fa-spinner fa-spin"></i></span>
+                </button>
+                <div id="loginMessage" class="message"></div>
+            </form>
+        </div>
+
+        <div class="login-deco-right">
+            <div class="floating-icon" style="--delay:0.5s">🌸</div>
+            <div class="floating-icon" style="--delay:1.5s">💫</div>
+            <div class="floating-icon" style="--delay:2.5s">✨</div>
+        </div>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboardPage" class="page">
+    <div class="dashboard-bg-deco">
+        <div class="bg-circle c1"></div>
+        <div class="bg-circle c2"></div>
+        <div class="bg-circle c3"></div>
+    </div>
+    <div class="dashboard-container">
+        <div class="dashboard-hero">
+            <div class="user-greeting">
+                <div class="greeting-kitty">🐱</div>
+                <div>
+                    <div class="greeting-sub">Selamat datang kembali~</div>
+                    <h1>Halo, <span id="userName">Kitty Friend</span>! 💕</h1>
+                    <p>Yuk mulai petualangan UI/UX yang seru hari ini~</p>
+                </div>
+            </div>
+            <div class="dashboard-stats">
+                <div class="stat-pill">📚 7 Slide</div>
+                <div class="stat-pill">👥 Tim Kami</div>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="card card-main" onclick="startPresentation()">
+                <div class="card-bg-emoji">🎨</div>
+                <div class="card-content">
+                    <div class="card-tag">POPULER</div>
+                    <div class="card-icon">🎨</div>
+                    <h3>Mulai Presentasi</h3>
+                    <p>Jelajahi 7 slide materi UI/UX dengan gaya cute yang interaktif!</p>
+                    <div class="card-meta">
+                        <span>📖 7 slide</span>
+                        <span>⏱ ~10 menit</span>
+                    </div>
+                </div>
+                <div class="card-cta">Mulai <i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <div class="card card-about" onclick="showAbout()">
+                <div class="card-bg-emoji">👥</div>
+                <div class="card-content">
+                    <div class="card-icon">👥</div>
+                    <h3>Tentang Tim</h3>
+                    <p>Kenali tim kreatif di balik Hello Kitty UXplorer~</p>
+                </div>
+                <div class="card-cta">Lihat Tim <i class="fas fa-arrow-right"></i></div>
+            </div>
+
+            <div class="card card-logout" onclick="logout()">
+                <div class="card-bg-emoji">🚪</div>
+                <div class="card-content">
+                    <div class="card-icon">🚪</div>
+                    <h3>Keluar</h3>
+                    <p>Sampai jumpa lagi ya~ Semoga harimu menyenangkan! 💕</p>
+                </div>
+                <div class="card-cta" style="color:#8B7E9A;">Logout <i class="fas fa-sign-out-alt"></i></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PRESENTASI -->
+<div id="presentationPage" class="page">
+    <div class="presentation-container">
+        <div class="pres-topbar">
+            <button class="btn-home" onclick="goToDashboard()">
+                <i class="fas fa-arrow-left"></i> Dashboard
+            </button>
+            <div class="pres-title-bar">
+                <span class="pres-kitty">🐾</span>
+                <span>Hello Kitty UXplorer</span>
+            </div>
+            <div class="slide-counter-top" id="slideCounterTop">1 / 8</div>
+        </div>
+
+        <div class="slide-container" id="slideContainer"></div>
+
+        <div class="slide-nav">
+            <button class="nav-btn" id="prevBtn" onclick="prevSlide()">
+                <i class="fas fa-chevron-left"></i> <span>Sebelumnya</span>
+            </button>
+            <div class="progress-section">
+                <div class="progress-dots" id="progressDots"></div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+            <button class="nav-btn next-btn" id="nextBtn" onclick="nextSlide()">
+                <span>Selanjutnya</span> <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<div id="aboutPage" class="page">
+    <div class="about-container">
+        <button class="btn-home" onclick="goToDashboard()">
+            <i class="fas fa-arrow-left"></i> Dashboard
+        </button>
+
+        <div class="about-header">
+            <div class="about-icon">🎀</div>
+            <h2>Tim Hello Kitty UXplorer</h2>
+            <p>Kelompok 5 yang penuh semangat dan kreativitas~ 💕</p>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card" style="--i:0">
+                <div class="team-card-bg"></div>
+                <div class="avatar-wrap">
+                    <div class="avatar">🪷</div>
+                    <div class="avatar-ring"></div>
+                </div>
+                <h3>Cindy</h3>
+                <div class="role-badge">2502310037</div>
+                <p>Cindy Amelya Ardina Putri</p>
+            </div>
+            <div class="team-card" style="--i:1">
+                <div class="team-card-bg"></div>
+                <div class="avatar-wrap">
+                    <div class="avatar">🌝</div>
+                    <div class="avatar-ring"></div>
+                </div>
+                <h3>Febi</h3>
+                <div class="role-badge">2502310032</div>
+                <p>Febiyana Sulastri</p>
+            </div>
+            <div class="team-card" style="--i:2">
+                <div class="team-card-bg"></div>
+                <div class="avatar-wrap">
+                    <div class="avatar">🌸</div>
+                    <div class="avatar-ring"></div>
+                </div>
+                <h3>Anna</h3>
+                <div class="role-badge">2502310043</div>
+                <p>Anna Nor Aini</p>
+            </div>
+            <div class="team-card" style="--i:2">
+                <div class="team-card-bg"></div>
+                <div class="avatar-wrap">
+                    <div class="avatar">🌚</div>
+                    <div class="avatar-ring"></div>
+                </div>
+                <h3>Jeje</h3>
+                <div class="role-badge">2502310042</div>
+                <p>Audy Jeany Salva K</p>
+            </div>
+        </div>
+
+        <!-- <div class="about-footer">
+            <div class="footer-quote">
+                "Design is not just what it looks like and feels like.<br>
+                Design is how it works." — Steve Jobs
+            </div>
+        </div> -->
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
